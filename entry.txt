@@ -1,0 +1,1 @@
+The flag was already on when I got here. I just watched the migration delete the primary and logged it as expected behavior.
